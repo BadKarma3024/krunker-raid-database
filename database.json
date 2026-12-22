@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22T17:55:59.441Z",
+  "raids": [
+    {
+      "id": "r1",
+      "name": "Soul Sanctum",
+      "type": "permanent",
+      "startDate": "",
+      "endDate": "",
+      "archived": false
+    },
+    {
+      "id": "r2",
+      "name": "Tortuga",
+      "type": "permanent",
+      "startDate": "",
+      "endDate": "",
+      "archived": false
+    },
+    {
+      "id": "r3",
+      "name": "Laboratory",
+      "type": "permanent",
+      "startDate": "",
+      "endDate": "",
+      "archived": false
+    },
+    {
+      "id": "r4",
+      "name": "Khepri",
+      "type": "permanent",
+      "startDate": "",
+      "endDate": "",
+      "archived": false
+    },
+    {
+      "id": "r5",
+      "name": "Bastion",
+      "type": "permanent",
+      "startDate": "",
+      "endDate": "",
+      "archived": false
+    }
+  ],
+  "skins": [
+    {
+      "id": "s1",
+      "name": "Ectoplasm",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_2_494.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r1"
+    },
+    {
+      "id": "s2",
+      "name": "Deviously",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/5_29.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r1"
+    },
+    {
+      "id": "s3",
+      "name": "Crowsnest",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_1_m9.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r2"
+    },
+    {
+      "id": "s4",
+      "name": "Flying Dutchman",
+      "rarity": "Unobtainable",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/9_4.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r2"
+    },
+    {
+      "id": "s5",
+      "name": "Good'ol'Pistol",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_3_m9_70.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r3"
+    },
+    {
+      "id": "s6",
+      "name": "Good'ol'Smg",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_4_m17.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r3"
+    },
+    {
+      "id": "s7",
+      "name": "Takao 11",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_11_m9.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r3"
+    },
+    {
+      "id": "s8",
+      "name": "Raider",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_6_m13_0.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s9",
+      "name": "Khopesh",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/melee/melee_130.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s10",
+      "name": "Tombfang",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_5_m9.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s11",
+      "name": "Osiris Head",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/1_465.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s12",
+      "name": "Osiris Waist",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/6_74.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s13",
+      "name": "Osiris Body",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/2_256.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s14",
+      "name": "Desert Dweller",
+      "rarity": "Unobtainable",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_7_m14.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s15",
+      "name": "Phoenix",
+      "rarity": "Unobtainable",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/9_14.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r4"
+    },
+    {
+      "id": "s16",
+      "name": "Drakon Slayer",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/melee/melee_210.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s17",
+      "name": "Ritual Remains",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_1_m52_535.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s18",
+      "name": "Soul Render",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_4_m36_455.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s19",
+      "name": "Crypt Keeper",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/weapons/weapon_10_m15_207.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s20",
+      "name": "Drakon's Sovereign",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/1_535.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s21",
+      "name": "Drakon's Aegis",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/2_326.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s22",
+      "name": "Drakon's Girdle",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/6_103.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s23",
+      "name": "Drakon's Greaves",
+      "rarity": "Contraband",
+      "image": "https://assets.krunker.io/textures/previews/cosmetics/8_71.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    },
+    {
+      "id": "s24",
+      "name": "Aureon Wrath",
+      "rarity": "Unobtainable",
+      "image": "https://assets.krunker.io/textures/previews/melee/melee_211.png?build=0QqL4WfzFekBNWPZM9Pkjy5yhF6y0ZOP",
+      "raidId": "r5"
+    }
+  ],
+  "players": [
+    {
+      "id": "p_mxz06cg2_o2htv",
+      "nickname": "Squeomartinez",
+      "drops": {
+        "s1": 1,
+        "s2": 1,
+        "s3": 1,
+        "s5": 2,
+        "s6": 1,
+        "s8": 2,
+        "s9": 1,
+        "s10": 1,
+        "s14": 1,
+        "s17": 2
+      }
+    }
+  ]
+}
